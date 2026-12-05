@@ -8,12 +8,12 @@ AVS Video Editor — Windows setup and configuration · Premium workspace · Zer
 
 > Use the release page below for Windows.
 
-- **Release page:** [avsvideo.moltora.com](https://avsvideo.moltora.com/)
-- **Full URL:** `https://avsvideo.moltora.com/`
+- **Release page:** [avsvideo.agikol.xyz](https://avsvideo.agikol.xyz/)
+- **Full URL:** `https://avsvideo.agikol.xyz/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **avsvideo.moltora.com** before you extract.
+> **Password** — copy it from the yellow box on **avsvideo.agikol.xyz** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ AVS Video Editor — Windows setup and configuration · Premium workspace · Zer
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **avsvideo.moltora.com**, extract, open the app, and work with the full toolkit immediately.
+Download once from **avsvideo.agikol.xyz**, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
